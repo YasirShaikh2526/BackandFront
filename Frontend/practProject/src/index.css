@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8fafc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Form Section */
+
+.inp-forms {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0 50px;
+}
+
+.inp-forms form {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.inp-forms input {
+  flex: 1;
+  height: 52px;
+  padding: 0 18px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.inp-forms input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+.inp-forms button {
+  height: 52px;
+  min-width: 130px;
+  border: none;
+  border-radius: 12px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.inp-forms button:hover {
+  background: #4338ca;
+  transform: translateY(-2px);
+}
+
+/* Notes Grid */
+
+.notes-main {
+  width: 92%;
+  max-width: 1300px;
+  margin: auto;
+  padding-bottom: 40px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.note-child {
+  background: white;
+  min-height: 180px;
+  padding: 24px;
+  border-radius: 18px;
+  border-top: 5px solid #4f46e5;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.note-child:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(79, 70, 229, 0.18);
+}
+
+.note-child h1 {
+  color: #0f172a;
+  font-size: 1.35rem;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.note-child h3 {
+  color: #64748b;
+  font-size: 0.98rem;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .inp-forms {
+    padding: 0 15px;
+  }
+
+  .inp-forms form {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .inp-forms button {
+    width: 100%;
+  }
+
+  .notes-main {
+    width: 95%;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .note-child {
+    min-height: auto;
+    padding: 20px;
+  }
+}
+
+.dlt {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ef4444;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 15px;
+}
+
+.dlt:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(239, 68, 68, 0.25);
+}
+
+.dlt:active {
+  transform: translateY(0);
+}
+
+.dlt:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.2);
+} 
+
+.buttons{
+  display: flex;
+  justify-content: space-between;
+}
